@@ -15,7 +15,9 @@ var DRIVE_FOLDER_NAME = "BienLai_28NgayTet";
 var ADMIN_NOTIFICATION_EMAILS = "jinnie.sg.nguyen@gmail.com, Levan6591@gmail.com";
 
 // 4. Cấu hình Telegram Bot nhận thông báo tức thì (Ting Ting khi có đơn mới)
-var TELEGRAM_BOT_TOKEN = "8885541615:AAHU9ji5_kYJqewkhICoc0KKu03loO7IGs4";
+var TELEGRAM_BOT_TOKEN = PropertiesService
+  .getScriptProperties()
+  .getProperty('TELEGRAM_BOT_TOKEN');
 var TELEGRAM_CHAT_ID = "-5114464957";
 var TELEGRAM_BOT_USERNAME = "AFFteam2Bot";
 
