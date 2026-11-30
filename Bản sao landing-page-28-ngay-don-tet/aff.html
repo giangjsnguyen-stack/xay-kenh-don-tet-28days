@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=d2ab60cb-2987-4266-89a7-172a98da314c
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cộng tác viên – Xây Kênh Đón Tết</title>
+<meta name="description" content="Đăng ký làm cộng tác viên chương trình Xây Kênh Đón Tết: nhận link giới thiệu riêng theo số điện thoại của bạn.">
+<meta property="og:title" content="Cộng tác viên – Xây Kênh Đón Tết">
+<meta property="og:image" content="video/thumbnail.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#06030D;--panel:#120A22;--purple:#A855F7;--magenta:#E040FB;--orange:#FF8A1F;--mai:#FFC93C;--dao:#FF7EB6;
+    --text:#F5F0FF;--muted:#B3A6CC;--line:rgba(168,85,247,.28);--grad:linear-gradient(90deg,#A855F7 0%,#E040FB 45%,#FF8A1F 100%)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Be Vietnam Pro",system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;font-size:17px;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+    radial-gradient(900px 600px at 0% 0%,rgba(124,58,237,.22),transparent 60%),
+    radial-gradient(900px 600px at 100% 100%,rgba(255,138,31,.16),transparent 60%),
+    radial-gradient(700px 420px at 50% 0%,rgba(255,201,60,.10),transparent 65%),
+    linear-gradient(rgba(168,85,247,.05) 1px,transparent 1px) 0 0/48px 48px,
+    linear-gradient(90deg,rgba(168,85,247,.05) 1px,transparent 1px) 0 0/48px 48px,var(--bg)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .spring{background:linear-gradient(90deg,#FF7EB6,#FFC93C);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .neon{border:1.5px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,var(--grad) border-box;box-shadow:0 0 24px rgba(168,85,247,.25)}
+  .topbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+  .logo{font-weight:900;letter-spacing:.08em;font-size:16px}
+  .logo .sig{font-family:"Dancing Script",cursive;font-size:23px;letter-spacing:0;color:#fff;margin-left:8px;text-shadow:0 0 12px rgba(224,64,251,.8)}
+  .back{color:#E9D5FF;font-weight:700;font-size:14.5px;text-decoration:none;border:1.5px solid rgba(168,85,247,.6);padding:9px 16px;border-radius:10px}
+  header.hero{text-align:center;padding:30px 0 10px}
+  .badge{display:inline-block;font-weight:800;font-size:15px;letter-spacing:.06em;padding:9px 20px;border-radius:99px;background:rgba(168,85,247,.14);border:1px solid rgba(168,85,247,.5);margin-bottom:20px}
+  h1{font-size:clamp(38px,7vw,76px);font-weight:900;line-height:1.05;
+    text-shadow:2px 2px 0 #A855F7,4px 4px 0 #7C3AED,0 0 26px rgba(224,64,251,.6)}
+  .lead{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:720px;margin:20px auto 0}
+  .lead b{color:var(--text)}
+  section{padding:46px 0}
+  h2{font-size:clamp(24px,3.6vw,34px);font-weight:900;text-align:center;margin-bottom:26px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{border-radius:20px;padding:26px 22px;text-align:center}
+  .step .n{width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font-size:26px;font-weight:900;box-shadow:0 0 18px rgba(224,64,251,.55)}
+  .step b{display:block;font-size:19px;margin-bottom:6px}
+  .step p{color:#D8CCF0;font-size:15.5px}
+  .grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+  .panel{border-radius:22px;padding:28px}
+  .panel h3{font-size:22px;margin-bottom:6px}
+  .panel .sub{color:var(--muted);font-size:15px;margin-bottom:8px}
+  label{display:block;font-weight:700;font-size:15px;margin:16px 0 7px;color:#EDE6FA}
+  label .req{color:var(--dao)}
+  input{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:1.5px solid rgba(168,85,247,.3);border-radius:12px;background:#0B0616;color:var(--text)}
+  input::placeholder{color:#6E6385}
+  input:focus{outline:0;border-color:var(--magenta);box-shadow:0 0 0 4px rgba(224,64,251,.18)}
+  .err{color:#FDA4AF;font-size:13.5px;margin-top:5px;display:none}
+  .invalid input{border-color:#FB7185} .invalid .err{display:block}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:900;font-size:17px;padding:16px 28px;border-radius:14px;border:0;cursor:pointer;text-decoration:none;color:#fff;background:var(--grad);box-shadow:0 10px 28px rgba(224,64,251,.35);width:100%;margin-top:22px}
+  .btn[disabled]{opacity:.7;cursor:wait}
+  .btn.sm{width:auto;margin:0;padding:10px 16px;font-size:14.5px;border-radius:10px;box-shadow:none}
+  .btn.ghost{background:transparent;border:1.5px solid rgba(168,85,247,.6);color:#E9D5FF}
+  .small{font-size:13.5px;color:var(--muted);margin-top:12px;text-align:center}
+  .result{display:none;margin-top:4px}
+  .result.show{display:block;animation:pop .35s ease}
+  @keyframes pop{from{transform:scale(.96);opacity:0}}
+  .ok{font-size:20px;font-weight:900;margin-bottom:10px}
+  .linkbox{display:flex;gap:10px;align-items:center;padding:14px;border-radius:14px;background:#0B0616;border:1.5px dashed rgba(255,201,60,.6);margin:12px 0;word-break:break-all;font-weight:700;color:#FFE7A3}
+  .linkbox span{flex:1}
+  .share{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .qr{display:block;width:190px;height:190px;margin:16px auto 0;background:#fff;padding:10px;border-radius:14px}
+  .tips{list-style:none;display:grid;gap:12px}
+  .tips li{position:relative;padding-left:24px;color:#E4DCF5}
+  .tips li::before{content:"✿";color:var(--dao);position:absolute;left:0;top:0}
+  .note{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(255,201,60,.08);border:1px solid rgba(255,201,60,.35);color:#FFE7A3;font-size:15px}
+  .comm{display:none}
+  .tgnote.zl{color:#93C5FD;background:rgba(0,104,255,.15);border-color:rgba(0,104,255,.6)}
+  .tgnote{display:inline-block;font-size:12.5px;font-weight:800;color:#7DD3FC;background:rgba(34,158,217,.15);border:1px solid rgba(34,158,217,.55);padding:2px 9px;border-radius:99px;margin-left:4px}
+  .hint{font-size:13px;color:var(--muted);margin-top:6px}
+  .deadline{display:block;width:fit-content;margin:0 auto 18px;padding:10px 18px;border-radius:12px;font-weight:700;color:#FFE7A3;background:rgba(255,201,60,.1);border:1.5px solid rgba(255,201,60,.55)}
+  .deadline b{color:#fff}
+  .closed{text-align:center;padding:26px 10px}
+  .closed b{display:block;font-size:22px;margin-bottom:8px}
+  .tgbtn{background:#229ED9;box-shadow:0 8px 22px rgba(34,158,217,.35);margin-top:14px}
+  .bankbox{margin-top:18px;padding:4px 16px 16px;border-radius:16px;background:rgba(255,201,60,.06);border:1px solid rgba(255,201,60,.35)}
+  .bankbox .bt{font-size:13px;font-weight:800;letter-spacing:.08em;color:#FFE7A3;margin-top:14px}
+  footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;padding:34px 20px;font-size:14px;margin-top:30px}
+  footer b{color:var(--text)}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#150A26;border:1.5px solid var(--magenta);padding:10px 18px;border-radius:12px;font-weight:700;opacity:0;transition:opacity .25s;pointer-events:none}
+  .toast.show{opacity:1}
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .tier{border-radius:20px;padding:24px 16px;text-align:center;position:relative}
+  .tier .cnt{font-size:14px;font-weight:800;letter-spacing:.08em;color:#E9D5FF}
+  .tier .pct{font-size:clamp(44px,6vw,60px);font-weight:900;line-height:1.1;margin:6px 0}
+  .tier .amt{font-size:15px;color:#FFE7A3;font-weight:700}
+  .tier .amt small{display:block;color:var(--muted);font-weight:500;font-size:12.5px}
+  .tier.top{box-shadow:0 0 34px rgba(255,201,60,.45)}
+  .tier.top::before{content:"CAO NHẤT";position:absolute;top:-11px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:900;letter-spacing:.1em;padding:4px 10px;border-radius:99px;background:linear-gradient(90deg,#FF7EB6,#FFC93C);color:#1a0b05}
+  .tier-note{text-align:center;color:var(--muted);font-size:15px;margin-top:18px}
+  .tier-note b{color:var(--text)}
+  @media (max-width:820px){ .tiers{grid-template-columns:1fr 1fr} }
+  @media (max-width:820px){ .steps,.grid2{grid-template-columns:1fr} .panel{padding:22px} .back{display:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="logo"><span class="gt">XÂY KÊNH ĐÓN TẾT</span><span class="sig">Kane Huynh</span></div>
+    <a class="back" href="./">← Xem trang chương trình</a>
+  </div>
+
+  <header class="hero">
+    <div class="badge">🤝 CHƯƠNG TRÌNH CỘNG TÁC VIÊN</div>
+    <div class="deadline" id="deadline">⏳ Link giới thiệu có hiệu lực đến <b>19:30 · 12/12/2026</b> – còn <b id="affLeft">…</b></div>
+    <h1>RỦ BẠN CÙNG<br><span class="spring">XÂY KÊNH ĐÓN TẾT</span></h1>
+    <p class="lead">Đăng ký bằng <b>số điện thoại</b> của bạn để nhận <b>link giới thiệu riêng</b>. Mỗi người đăng ký Thử thách 28 ngày qua link của bạn đều được ghi nhận là <b>khách của bạn</b>, hoa hồng lên tới <b class="spring">80%</b>.</p>
+  </header>
+
+  <section>
+    <h2>3 BƯỚC <span class="gt">ĐƠN GIẢN</span></h2>
+    <div class="steps">
+      <div class="step neon"><div class="n">1</div><b>Đăng ký CTV</b><p>Điền họ tên và số điện thoại. Số điện thoại chính là mã cộng tác viên của bạn.</p></div>
+      <div class="step neon"><div class="n">2</div><b>Nhận link riêng</b><p>Link của bạn có dạng <b>…/?ref=SĐT-của-bạn</b>, copy hoặc chia sẻ chỉ với 1 chạm.</p></div>
+      <div class="step neon"><div class="n">3</div><b>Chia sẻ & nhận hoa hồng</b><p>Bạn bè mở link và đăng ký, hệ thống tự ghi bạn là người giới thiệu. Hoa hồng 30% – 80%.</p></div>
+    </div>
+  </section>
+
+  <section id="hoa-hong">
+    <h2>HOA HỒNG <span class="spring">BẬC THANG</span></h2>
+    <p class="lead" style="text-align:center;margin:-10px auto 26px">Tính <b>lũy tiến</b>: càng giới thiệu nhiều, các học viên sau càng được % cao hơn. Tính trên <b>học phí thực đóng</b> của mỗi học viên. Học phí tăng theo ngày: Đến hết 11/12: 499K · Ngày 12/12: 799K · Sau khai giảng: 999K.</p>
+    <div class="tiers">
+      <div class="tier neon"><div class="cnt">HỌC VIÊN THỨ 1 – 3</div><div class="pct gt">30%</div><div class="amt">149.700đ – 299.700đ<small>mỗi học viên</small></div></div>
+      <div class="tier neon"><div class="cnt">HỌC VIÊN THỨ 4 – 6</div><div class="pct gt">50%</div><div class="amt">249.500đ – 499.500đ<small>mỗi học viên</small></div></div>
+      <div class="tier neon"><div class="cnt">HỌC VIÊN THỨ 7 – 10</div><div class="pct gt">70%</div><div class="amt">349.300đ – 699.300đ<small>mỗi học viên</small></div></div>
+      <div class="tier neon top"><div class="cnt">TỪ HỌC VIÊN THỨ 11</div><div class="pct spring">80%</div><div class="amt">399.200đ – 799.200đ<small>mỗi học viên</small></div></div>
+    </div>
+    <p class="tier-note">Chỉ tính học viên <b>đã xác nhận thanh toán</b> qua link của bạn. Hoa hồng được <b>chuyển khoản</b> vào tài khoản bạn đăng ký.<br>Ví dụ 5 học viên đều đóng 499K: 3 × 149.700đ + 2 × 249.500đ = <b>948.100đ</b>. Nếu 2 người sau đóng 799K: 3 × 149.700đ + 2 × 399.500đ = <b>1.248.100đ</b>.<br>💡 Giới thiệu sớm thì bạn bè được giá tốt; giới thiệu muộn thì học phí cao hơn và hoa hồng của bạn cũng cao hơn.</p>
+  </section>
+
+  <section id="dang-ky-ctv">
+    <div class="grid2">
+      <div class="panel neon">
+        <div id="formWrap">
+          <h3 class="gt">Đăng ký làm cộng tác viên</h3>
+          <p class="sub">Đã đăng ký rồi? Cứ nhập lại đúng số điện thoại để lấy lại link.</p>
+          <form id="ctvForm" novalidate>
+            <div class="field"><label for="cName">Họ và tên <span class="req">*</span></label>
+              <input id="cName" type="text" placeholder="Nguyễn Văn A" autocomplete="name"><div class="err">Vui lòng nhập họ tên.</div></div>
+            <div class="field"><label for="cPhone">Số điện thoại (mã CTV) <span class="tgnote">✈️ có dùng Telegram</span> <span class="req">*</span></label>
+              <input id="cPhone" type="tel" inputmode="numeric" placeholder="09xx xxx xxx" autocomplete="tel"><div class="err">Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).</div><div class="hint">Nên dùng số điện thoại đã đăng ký Telegram để nhận thông báo hoa hồng tự động qua bot ngay khi khách được xác nhận.</div></div>
+            <div class="field"><label for="cZalo">Số Zalo <span class="tgnote zl">💬 liên hệ nội bộ</span></label>
+              <input id="cZalo" type="tel" inputmode="numeric" placeholder="Bỏ trống nếu trùng số ở trên" autocomplete="tel"><div class="err">Số Zalo chưa đúng (10 số, bắt đầu bằng 0).</div><div class="hint">Ban tổ chức dùng Zalo để trao đổi, hỗ trợ và chốt hoa hồng với bạn.</div></div>
+            <div class="field"><label for="cEmail">Email nhận thông báo đơn & hoa hồng <span class="tgnote zl">📧 khuyên dùng</span></label>
+              <input id="cEmail" type="email" placeholder="ban@email.com" autocomplete="email">
+              <div class="hint">💡 Điền email để nhận thông báo tức thì mỗi khi có khách mới đăng ký qua link giới thiệu của bạn!</div>
+            </div>
+            <div class="bankbox">
+              <div class="bt">💳 TÀI KHOẢN NHẬN HOA HỒNG (Điền ngay hoặc bổ sung sau)</div>
+              <div class="field"><label for="cBank">Ngân hàng <small style="color:#B3A6CC;font-weight:400">(không bắt buộc)</small></label>
+                <input id="cBank" type="text" placeholder="VD: Vietcombank, MB, ACB, Techcombank..." list="bankList"><div class="err">Vui lòng chọn tên ngân hàng.</div></div>
+              <div class="field"><label for="cAcc">Số tài khoản <small style="color:#B3A6CC;font-weight:400">(không bắt buộc)</small></label>
+                <input id="cAcc" type="text" inputmode="numeric" placeholder="Số tài khoản ngân hàng"><div class="err">Số tài khoản chưa đúng.</div></div>
+              <div class="field"><label for="cAccName">Tên chủ tài khoản <small style="color:#B3A6CC;font-weight:400">(không bắt buộc)</small></label>
+                <input id="cAccName" type="text" placeholder="NGUYEN VAN A" style="text-transform:uppercase"><div class="err">Vui lòng nhập tên chủ tài khoản.</div></div>
+              <datalist id="bankList"><option>Vietcombank</option><option>VietinBank</option><option>BIDV</option><option>Agribank</option><option>MB Bank</option><option>Techcombank</option><option>ACB</option><option>VPBank</option><option>TPBank</option><option>Sacombank</option><option>VIB</option><option>HDBank</option><option>OCB</option><option>SHB</option><option>MSB</option></datalist>
+            </div>
+            <button class="btn" id="cBtn" type="submit">NHẬN LINK GIỚI THIỆU →</button>
+            <p class="small">🔒 Thông tin chỉ dùng để ghi nhận khách bạn giới thiệu.</p>
+          </form>
+        </div>
+
+        <div class="result" id="result">
+          <div class="ok">🎉 <span class="spring">Link giới thiệu của bạn đây!</span></div>
+          <p class="sub" id="resultSub">Chia sẻ link này cho bạn bè. Ai đăng ký qua link sẽ được ghi nhận là khách của bạn.</p>
+          <div class="linkbox"><span id="myLink"></span><button class="btn sm" id="copyLink" type="button">Copy</button></div>
+          <div class="share">
+            <button class="btn sm" id="shareBtn" type="button">📤 Chia sẻ</button>
+            <a class="btn sm ghost" id="fbShare" target="_blank" rel="noopener">Facebook</a>
+            <button class="btn sm ghost" id="copyMsg" type="button">Copy lời mời</button>
+            <button class="btn sm ghost" id="again" type="button">Đổi số khác</button>
+          </div>
+          <a class="btn tgbtn" id="tgCtv" target="_blank" rel="noopener" style="display:none">✈️ Nhận thông báo hoa hồng qua Telegram</a>
+          <img class="qr" id="qr" alt="Mã QR link giới thiệu">
+          <p class="small">Mã QR dẫn tới link của bạn – in ra hoặc gửi ảnh cho bạn bè quét.</p>
+        </div>
+      </div>
+
+      <div class="panel neon">
+        <h3>💡 Mẹo giới thiệu hiệu quả</h3>
+        <ul class="tips" style="margin-top:14px">
+          <li>Chia sẻ trải nghiệm thật của bạn: vì sao bạn muốn xây kênh trước Tết.</li>
+          <li>Gửi link kèm video giới thiệu 3 phút ở đầu trang chương trình để bạn bè nghe nhanh.</li>
+          <li>Rủ những người đang loay hoay đăng bài mà chưa có khách – chương trình dành cho họ.</li>
+          <li>Nhắc bạn bè mở <b>đúng link của bạn</b> rồi mới đăng ký, để hệ thống ghi nhận.</li>
+        </ul>
+        <div class="note comm" id="commBox"></div>
+        <div class="note">📌 Link giới thiệu có hiệu lực đến <b>19:30 Thứ Bảy 12/12/2026</b> (giờ khai giảng). Người được giới thiệu đăng ký trước thời điểm này đều được ghi nhận cho bạn, kể cả khi họ mở lại trang sau đó.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div><b>XÂY KÊNH ĐÓN TẾT</b> – Chương trình cộng tác viên</div>
+  <div style="margin-top:8px">Hotline/Zalo hỗ trợ: <a href="tel:0964111169" style="color:#fbbf24;font-weight:700;text-decoration:none"><span id="fHotline">0964.111.169</span></a> · <a href="https://zalo.me/0964111169" target="_blank" rel="noopener" style="color:#93c5fd;font-weight:700;text-decoration:none">💬 Chat Zalo (0964.111.169)</a></div>
+</footer>
+<div class="toast" id="toast">Đã copy ✓</div>
+
+<script>
+const CONFIG = {
+  // Cùng URL Apps Script với trang bán hàng – dữ liệu CTV vào tab "CTV" (sheet 2)
+  ENDPOINT: "https://script.google.com/macros/s/AKfycbwO_p7ejqf5FRIQWp9Gp4rvc3eVq6JkMiIgzQUeSDZoH0qNNR4CKAZARU-V4neETZ2I/exec",
+  HOTLINE:  "0964.111.169",
+  // Chính sách hoa hồng hiển thị trên trang (để trống = ẩn khung này)
+  COMMISSION_TEXT: ""
+};
+const $ = id => document.getElementById(id);
+// ----- Hạn chương trình CTV: 19:30 12/12/2026 (giờ khai giảng) -----
+const AFF_END = new Date("2026-12-12T19:30:00+07:00").getTime();
+function affTick(){
+  let diff = AFF_END - Date.now();
+  if (diff <= 0){
+    $("deadline").innerHTML = "⛔ Chương trình cộng tác viên đã kết thúc lúc <b>19:30 · 12/12/2026</b>";
+    $("formWrap").innerHTML = '<div class="closed"><b>Đã hết hạn đăng ký CTV</b>Link giới thiệu chỉ ghi nhận các đăng ký trước 19:30 ngày 12/12/2026. Cảm ơn bạn đã đồng hành! 🧧</div>';
+    return false;
+  }
+  const d = Math.floor(diff / 864e5), h = Math.floor(diff % 864e5 / 36e5), m = Math.floor(diff % 36e5 / 6e4);
+  $("affLeft").textContent = (d ? d + " ngày " : "") + h + " giờ " + m + " phút";
+  return true;
+}
+$("fHotline").textContent = CONFIG.HOTLINE;
+if (affTick()) { const _t = setInterval(() => { if (!affTick()) clearInterval(_t); }, 30000); }
+if (CONFIG.COMMISSION_TEXT){ $("commBox").innerHTML = "🎁 " + CONFIG.COMMISSION_TEXT; $("commBox").style.display = "block"; }
+
+let TG_BOT = "";
+fetch(CONFIG.ENDPOINT).then(r => r.json()).then(j => { TG_BOT = j.bot || ""; showTg(); }).catch(() => {});
+function showTg(){
+  const p = window._ctvPhone;
+  if (!TG_BOT || !p) return;
+  $("tgCtv").href = "https://t.me/" + TG_BOT + "?start=ctv_" + p; $("tgCtv").style.display = "flex";
+}
+let salesUrl = location.origin + location.pathname.replace(/\/aff(\/index\.html|\.html|\/)?$/, "/");
+if (!salesUrl.endsWith("/")) salesUrl += "/";           // trang bán hàng cùng thư mục
+const linkFor = p => salesUrl + "?ref=" + p;
+const toast = m => { $("toast").textContent = m; $("toast").classList.add("show"); setTimeout(() => $("toast").classList.remove("show"), 1600); };
+const copy = (t, m) => navigator.clipboard?.writeText(t).then(() => toast(m || "Đã copy ✓"));
+
+function showLink(phone, name, existed){
+  const link = linkFor(phone);
+  $("myLink").textContent = link;
+  $("fbShare").href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(link);
+  $("qr").src = "https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=0&data=" + encodeURIComponent(link);
+  $("resultSub").textContent = existed
+    ? "Số điện thoại này đã là cộng tác viên – đây là link của bạn."
+    : "Chia sẻ link này cho bạn bè. Ai đăng ký qua link sẽ được ghi nhận là khách của bạn.";
+  $("formWrap").style.display = "none"; $("result").classList.add("show");
+  localStorage.setItem("xkdt_ctv", JSON.stringify({ phone, name }));
+  window._ctvPhone = phone; showTg();
+  window._invite = `Mình đang tham gia Thử thách 28 ngày XÂY KÊNH ĐÓN TẾT cùng thầy Kane Huynh – 1 tuần lý thuyết, 3 tuần thực hành có người sửa kênh. Bạn xem thử nhé: ${link}`;
+}
+$("copyLink").onclick = () => copy($("myLink").textContent, "Đã copy link ✓");
+$("copyMsg").onclick = () => copy(window._invite, "Đã copy lời mời ✓");
+$("shareBtn").onclick = () => navigator.share
+  ? navigator.share({ title: "Xây Kênh Đón Tết", text: window._invite.replace(/ https?:.*$/, ""), url: $("myLink").textContent }).catch(() => {})
+  : copy(window._invite, "Đã copy lời mời ✓");
+$("again").onclick = () => { $("result").classList.remove("show"); $("formWrap").style.display = "block"; localStorage.removeItem("xkdt_ctv"); };
+
+// đã đăng ký trước đó trên máy này → hiện lại link
+try { const s = JSON.parse(localStorage.getItem("xkdt_ctv")); if (s && s.phone && Date.now() < AFF_END) showLink(s.phone, s.name, true); } catch(e){}
+
+$("ctvForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const name = $("cName").value.trim(), phone = $("cPhone").value.replace(/\D/g, "");
+  const bank = $("cBank").value.trim(), acc = $("cAcc").value.replace(/\s/g, ""), accName = $("cAccName").value.trim().toUpperCase();
+  const okName = name.length >= 2;
+  const okPhone = /^0\d{9}$/.test(phone);
+  const okBank = !bank || bank.length >= 2;
+  const okAcc = !acc || /^\d{4,20}$/.test(acc);
+  const okAccName = !accName || accName.length >= 2;
+  const zalo = $("cZalo").value.replace(/\D/g, ""), okZalo = !zalo || /^0\d{9}$/.test(zalo);
+
+  [["cName", okName], ["cPhone", okPhone], ["cZalo", okZalo], ["cBank", okBank], ["cAcc", okAcc], ["cAccName", okAccName]]
+    .forEach(([id, ok]) => $(id).closest(".field").classList.toggle("invalid", !ok));
+
+  if (!okName) {
+    alert("Vui lòng nhập Họ và tên của bạn!");
+    $("cName").focus();
+    return;
+  }
+  if (!okPhone) {
+    alert("Vui lòng nhập đúng Số điện thoại (10 chữ số, bắt đầu bằng số 0) để tạo mã CTV!");
+    $("cPhone").focus();
+    return;
+  }
+
+  const btn = $("cBtn");
+  btn.disabled = true;
+  btn.textContent = "Đang tạo link của bạn...";
+
+  // 1. Tạo và hiển thị ngay link giới thiệu lập tức (không bắt người dùng chờ)
+  showLink(phone, name, false);
+
+  // 2. Gửi đồng bộ lên Google Apps Script & Telegram
+  try {
+    const payload = {
+      type: "ctv",
+      fullname: name,
+      phone: phone,
+      email: $("cEmail").value.trim(),
+      contact: "Zalo " + (zalo || phone),
+      link: linkFor(phone),
+      bank: bank || "Chưa điền",
+      bankAcc: acc || "Chưa điền",
+      bankName: accName || "Chưa điền"
+    };
+    fetch(CONFIG.ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    }).then(r => r.json()).then(j => {
+      if (j && j.existed) {
+        $("resultSub").textContent = "Số điện thoại này đã là cộng tác viên – đây là link của bạn.";
+      }
+    }).catch(err => {
+      console.warn("Ghi nhận CTV:", err);
+    });
+  } catch(err) {
+    console.warn("Lỗi gửi:", err);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "NHẬN LINK GIỚI THIỆU →";
+  }
+});
+</script>
+</body>
+</html>
+
